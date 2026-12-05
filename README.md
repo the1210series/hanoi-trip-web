@@ -1,6 +1,6 @@
 # Hà Nội xưa & nay · 9–14/12/2026
 
-Trang lịch trình Hà Nội – Ninh Bình – Hòa Bình: hero phố cổ động theo giờ Hà Nội thật (trời, mặt trời, đèn lồng, pháo hoa), bản đồ lộ trình từng ngày, và popup cho từng điểm với ảnh, đường đi, Google Maps.
+Trang lịch trình Hà Nội – Ninh Bình: hero phố cổ động theo giờ Hà Nội thật (trời, mặt trời, đèn lồng, pháo hoa), bản đồ lộ trình từng ngày, và popup cho từng điểm với ảnh, đường đi, Google Maps.
 
 ## Chạy thử trên máy
 
