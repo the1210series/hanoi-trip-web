@@ -49,7 +49,7 @@ D.forEach((day, d) => day.items.forEach(([t, title, cost, note, alt, pk, kind, f
   const gal = []; const add = k => k && k !== HOME && (P[k].img || []).forEach(x => IMG[x] && !gal.includes(x) && gal.push(x));
   if (kind === 'move') { add(pk); add(from); if (!gal.length) add('pholo') } else add(pk), !gal.length && P[pk].img.forEach(x => IMG[x] && gal.push(x));
   const photos = gal.flatMap(k => IMG[k]);
-  const h = hop(fk, pk); if (h && d === 2 && h.mode === 'bike') { h.label = 'Xe máy thuê'; h.cost = '' }
+  const h = hop(fk, pk); if (h && (d === 1 || d === 2) && h.mode === 'bike') { h.label = 'Xe máy thuê'; h.cost = '' }
   const ak = kind === 'move' && pk === HOME ? fk : pk;
   ITEMS.push({ g: ITEMS.length, d, i, t, title, cost, note, alt, pk, kind: kind || 'see', fk, hop: h, photos, ab: (typeof ABOUT !== 'undefined' ? ABOUT : {})[ak] || null });
 }));
@@ -87,7 +87,7 @@ function fxLoop() {
 const burstEl = (el, o) => { const r = el.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, o) };
 
 /* ================= render: marquee, pills, days, stats, prep ================= */
-const FOOD = ['Phở cuốn', 'Bún chả', 'Bánh cuốn', 'Cà phê trứng', 'Chả cá', 'Bún thang', 'Bánh mì', 'Kem Tràng Tiền', 'Bún đậu', 'Nem chua rán', 'Cơm cháy', 'Bún riêu'];
+const FOOD = ['Phở cuốn', 'Bún chả', 'Bánh cuốn', 'Cà phê trứng', 'Chả cá', 'Cơm lam', 'Bánh mì', 'Kem Tràng Tiền', 'Bún đậu', 'Cà phê đường tàu', 'Cơm cháy', 'Bún riêu'];
 $('#mq').innerHTML = [0, 1].map(() => FOOD.map(f => `<span>${esc(f)}<b>✦</b></span>`).join('')).join('');
 
 const pills = $('#pills'), ind = $('#ind');
@@ -128,7 +128,7 @@ const sights = ITEMS.filter(x => x.kind === 'see').length, meals = ITEMS.filter(
 const kmTotal = Math.round(ITEMS.reduce((s, x) => s + (x.hop ? x.hop.km : 0), 0));
 $('#stats').innerHTML = [[6, 'ngày trên đường'], [sights, 'điểm tham quan'], [meals, 'bữa ăn đặc sản'], [kmTotal, 'km di chuyển']].map(([v, l]) => `<div class="st"><b data-v="${v}">${v}</b><span>${l}</span></div>`).join('');
 
-$('#prep').innerHTML = `<div class="budget"><div><h3>Sổ chi tiêu dự kiến</h3>${BUDGET.map(([a, b, v]) => `<div class="bl"><span>${esc(a)}</span><b>${esc(b)}</b><i><u data-w="${v / Math.max(...BUDGET.map(x => x[2])) * 100}"></u></i></div>`).join('')}</div><div class="tot"><small>Tổng cộng</small><b>2,7–3,2<span style="font-size:.4em;color:var(--gold2)"> triệu</span></b><span>Chưa gồm phòng và vé máy bay</span></div></div>`;
+$('#prep').innerHTML = `<div class="budget"><div><h3>Sổ chi tiêu dự kiến</h3>${BUDGET.map(([a, b, v]) => `<div class="bl"><span>${esc(a)}</span><b>${esc(b)}</b><i><u data-w="${v / Math.max(...BUDGET.map(x => x[2])) * 100}"></u></i></div>`).join('')}</div><div class="tot"><small>Tổng cộng</small><b>3,2–3,7<span style="font-size:.4em;color:var(--gold2)"> triệu</span></b><span>Chưa gồm phòng và vé máy bay</span></div></div>`;
 
 /* ================= hero: title split, sky canvas, time ================= */
 const graphemes = s => window.Intl && Intl.Segmenter ? [...new Intl.Segmenter('vi', { granularity: 'grapheme' }).segment(s)].map(x => x.segment) : [...s];
