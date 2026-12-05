@@ -133,10 +133,10 @@ const ABOUT = {
   },
   caugiay: {
     sub: 'Ăn no trước khi vào triển lãm',
-    p: ['Quanh Bảo tàng Lịch sử Quân sự, khu Mễ Trì – Đại lộ Thăng Long có nhiều quán cơm văn phòng, bún, phở phục vụ nhanh, giá mềm.',
+    p: ['Phố Ngọc Lâm và Nguyễn Văn Cừ bên kia cầu Chương Dương có nhiều quán cơm, bún, phở phục vụ nhanh, giá mềm, cách cổng sân bay Gia Lâm vài phút.',
         'Triển lãm không cho mang đồ ăn, nước uống vào và có thể phải đứng xếp hàng lâu, nên ăn no và đi vệ sinh trước khi đi.'],
-    hl: ['Cơm văn phòng tự chọn', 'Bún, phở trộn', 'Gọi Grab ngay tại quán'],
-    info: [['Giá', '35–60k'], ['Mẹo', 'Rời quán trước 12h vì đường sang Gia Lâm dài']],
+    hl: ['Cơm văn phòng tự chọn', 'Bún, phở trộn', 'Đi bộ ra cổng triển lãm'],
+    info: [['Giá', '35–60k'], ['Mẹo', 'Ăn xong trước 12h để ra cổng xếp hàng']],
   },
   gialam: {
     sub: 'Triển lãm Quốc phòng quốc tế lần thứ ba',
