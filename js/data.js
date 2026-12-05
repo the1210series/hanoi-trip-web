@@ -20,6 +20,7 @@ const P = {
   badinh: { n: 'Quảng trường Ba Đình', q: 'Quảng trường Ba Đình, Hà Nội', ll: [21.0367, 105.8358], img: ['badinh'], d: 'Nơi đọc Tuyên ngôn Độc lập 2/9/1945. Lễ hạ cờ diễn ra lúc 21h hằng ngày, đội tiêu binh duyệt bước rất trang nghiêm.' },
   gahn: { n: 'Ga Hà Nội', q: 'Ga Hà Nội, 120 Lê Duẩn', ll: [21.0245, 105.8412], img: ['gahn'], d: 'Ga chính của đường sắt Bắc – Nam. Tàu đi Ninh Bình mất khoảng 2–2,5 giờ. Có thể đi xe khách từ bến Giáp Bát.' },
   ninhbinh: { n: 'Ga / thành phố Ninh Bình', q: 'Ga Ninh Bình', ll: [20.2563, 105.9750], img: ['trangan'], d: 'Quanh ga có nhiều chỗ thuê xe máy (~150k/ngày) và xe đạp. Tràng An cách khoảng 7 km, Hang Múa khoảng 6 km.' },
+  thuexe: { n: 'Thuê xe máy chị Trang – ga Ninh Bình', q: 'Cho thuê xe máy chị Trang, 454 Ngô Gia Tự, Ninh Bình', ll: [20.2556, 105.9760], img: ['trangan'], d: 'Hai chỗ thuê xe hay được giới thiệu gần ga Ninh Bình: chị Trang (454 Ngô Gia Tự, đối diện ga) và Khánh Chi (80 Lương Văn Tụy, giao xe tận ga).' },
   trangan: { n: 'Tràng An', q: 'Bến thuyền Tràng An, Ninh Bình', ll: [20.2537, 105.9130], img: ['trangan', 'hoalu'], d: 'Di sản kép UNESCO: đò nan len qua các hang xuyên núi đá vôi, đền, phủ giữa núi. Tuyến đò khoảng 2,5–3 giờ.' },
   comchay: { n: 'Nhà hàng Thăng Long (dê núi, cơm cháy)', q: 'Nhà hàng Thăng Long dê núi cơm cháy, Chi Phong, Trường Yên, Ninh Bình', ll: [20.2590, 105.9160], img: ['comchay'], d: 'Nhà hàng đặc sản ở thôn Chi Phong, gần bến thuyền Tràng An: cơm cháy, dê núi tái chanh, dê nướng. Mở 9h–23h.' },
   hangmua: { n: 'Hang Múa', q: 'Hang Múa, Ninh Bình', ll: [20.2297, 105.9358], img: ['hangmua'], d: 'Leo khoảng 500 bậc đá lên đỉnh Ngọa Long, nhìn trọn cánh đồng Tam Cốc và sông Ngô Đồng. Chiều muộn ánh sáng đẹp nhất.' },
@@ -51,7 +52,7 @@ const D = [
   { date: '2026-12-10', name: 'Thứ Năm 10/12', theme: 'Ninh Bình: Tràng An, Hang Múa', items: [
     ['5h30', 'Bánh mì mua mang theo', '~25k', 'Mua từ tối 9/12 hoặc ở ga/bến xe', '', HOME, 'meal'],
     ['6h', 'Ga Hà Nội → Ninh Bình', '100–150k', 'Đi tàu, hoặc xe khách từ bến Giáp Bát', 'Mưa to: đổi ngày (xem ghi chú)', 'ninhbinh', 'move', 'gahn'],
-    ['8h30', 'Thuê xe máy', '~150k', 'Xe đạp 50–100k nếu không chạy xe máy', 'Mặc áo mưa bộ', 'ninhbinh'],
+    ['8h30', 'Thuê xe máy: chị Trang (đối diện ga) hoặc Khánh Chi', '80–150k', 'Chị Trang 0976 499 223, 454 Ngô Gia Tự: xe số ~80k, xe ga ~120k. Khánh Chi 094 286 20 99, 80 Lương Văn Tụy: giao xe miễn phí tại ga. Gọi đặt trước từ tối 9/12; mang CCCD + bằng lái', 'Mặc áo mưa bộ; hỏi mượn áo mưa khi thuê', 'thuexe'],
     ['9h', 'Tràng An', '250k', 'Đi đò khoảng 2,5–3 giờ', 'Mưa nhỏ vẫn đi, đò có áo mưa', 'trangan'],
     ['12h30', 'Nhà hàng Thăng Long: cơm cháy, dê núi', '~150k', 'Thôn Chi Phong, gần bến Tràng An. Hotline 0975 155 458', '', 'comchay', 'meal'],
     ['15h', 'Hang Múa', '150k', 'Lên đỉnh lúc chiều muộn chụp đẹp nhất', 'Bỏ vì bậc đá trơn; thay bằng Cố đô Hoa Lư (~20k)', 'hangmua'],

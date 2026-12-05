@@ -92,9 +92,16 @@ const ABOUT = {
   ninhbinh: {
     sub: 'Điểm xuất phát khám phá cố đô',
     p: ['Ninh Bình nằm cách Hà Nội khoảng 95 km về phía nam, là vùng đất cố đô Hoa Lư của hai triều Đinh, Tiền Lê (968–1010). Từ ga và trung tâm, Tràng An cách khoảng 7 km, Tam Cốc – Hang Múa khoảng 6–8 km.',
-        'Cách đi tiện nhất là thuê xe máy ngay quanh ga (khoảng 150k/ngày, nhớ mang bằng lái) hoặc xe đạp nếu thích chậm rãi. Đường trong vùng phẳng, cảnh hai bên toàn núi đá vôi và ruộng lúa.'],
+        'Cách đi tiện nhất là thuê xe máy ngay quanh ga (chị Trang đối diện ga, hoặc Khánh Chi giao xe tận ga; 80–150k/ngày, nhớ mang bằng lái) hoặc xe đạp nếu thích chậm rãi. Đường trong vùng phẳng, cảnh hai bên toàn núi đá vôi và ruộng lúa.'],
     hl: ['Thuê xe máy quanh ga', 'Đường làng giữa núi đá vôi', 'Cố đô Hoa Lư (phương án dự phòng)'],
     info: [['Thuê xe', 'Xe máy ~150k, xe đạp 50–100k'], ['Mẹo', 'Chụp ảnh xe và giấy tờ khi nhận xe']],
+  },
+  thuexe: {
+    sub: 'Thuê xe máy ngay khi xuống tàu',
+    p: ['Chị Trang (454 Ngô Gia Tự) nằm đối diện ga Ninh Bình, xuống tàu đi bộ vài bước là tới, được nhiều blog du lịch giới thiệu. Khánh Chi (80 Lương Văn Tụy) giao xe miễn phí ra ga, bến xe hoặc trung tâm, hợp đồng rõ ràng.',
+        'Dự phòng: Đức Thắng (0377 500 188, 102/6 Lê Thái Tổ) giao xe kèm 2 mũ bảo hiểm, 2 áo mưa và 1 lít xăng; Việt Dũng (0943 551 799, 64 đường 27/7) có nhiều xe ga.'],
+    hl: ['Chị Trang: đối diện ga', 'Khánh Chi: giao xe tận ga', 'Đức Thắng: kèm áo mưa, xăng'],
+    info: [['Chị Trang', '0976 499 223 · xe số ~80k, xe ga ~120k'], ['Khánh Chi', '094 286 20 99 · 80–150k'], ['Giấy tờ', 'CCCD + bằng lái A1; thường không cọc tiền'], ['Khi nhận xe', 'Chụp ảnh xe, thử phanh, đèn, hỏi chỗ trả xe nếu về muộn']],
   },
   trangan: {
     sub: 'Di sản kép UNESCO, đò len qua núi',
