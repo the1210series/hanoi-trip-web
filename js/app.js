@@ -257,7 +257,19 @@ function initMap() {
   if (map || !LF) return;
   map = LF.map('map', { zoomControl: false, attributionControl: true, scrollWheelZoom: false, tap: true }).setView([21.03, 105.84], 13);
   LF.control.zoom({ position: 'topright' }).addTo(map);
-  LF.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
+  // Nền bản đồ: thử lần lượt từng nguồn; nguồn nào bị chặn/không tải được thì tự chuyển nguồn kế tiếp
+  const TILES = [
+    ['https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }],
+    ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, attribution: 'Tiles © Esri' }],
+    ['https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', { maxZoom: 19, subdomains: 'abc', attribution: '© OpenStreetMap, HOT' }],
+  ];
+  let ti = 0, tl = null, ok = 0, bad = 0, guard = 0;
+  const useTiles = k => {
+    if (tl) tl.remove(); ti = k; ok = 0; bad = 0; clearTimeout(guard);
+    tl = LF.tileLayer(...TILES[k]).on('tileload', () => { ok++; clearTimeout(guard) }).on('tileerror', () => { if (++bad >= 3 && !ok && ti < TILES.length - 1) useTiles(ti + 1) }).addTo(map);
+    guard = setTimeout(() => { if (!ok && ti < TILES.length - 1) useTiles(ti + 1) }, 7000);
+  };
+  useTiles(0);
   map.on('click', () => map.scrollWheelZoom.enable());
 }
 function showMapDay(d) {
