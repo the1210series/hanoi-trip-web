@@ -26,13 +26,6 @@ const ABOUT = {
     hl: ['Bún chả nướng than hoa', 'Phở bò, bánh cuốn buổi sáng', 'Cơm bình dân tự chọn món'],
     info: [['Giá', '35–60k một suất'], ['Mẹo', 'Chọn quán đông khách, có bếp nướng trước cửa']],
   },
-  tranquoc: {
-    sub: 'Ngôi chùa cổ nhất Thăng Long, giữa Hồ Tây',
-    p: ['Chùa có từ thời Lý Nam Đế (thế kỷ VI), ban đầu tên Khai Quốc và nằm ngoài bãi sông Hồng. Năm 1615 chùa được dời vào bán đảo Cá Vàng trên Hồ Tây; tên Trấn Quốc có từ thời Lê.',
-        'Nổi bật nhất là bảo tháp Lục Độ Đài Sen 11 tầng màu đỏ sẫm, mỗi tầng có tượng Phật bằng đá quý. Trong vườn có cây bồ đề chiết từ cây bồ đề nơi Đức Phật thành đạo, do Tổng thống Ấn Độ tặng năm 1959.'],
-    hl: ['Bảo tháp 11 tầng', 'Cây bồ đề Ấn Độ tặng', 'Hoàng hôn Hồ Tây từ đường Thanh Niên'],
-    info: [['Giờ mở cửa', 'Khoảng 8h–16h'], ['Vé', 'Miễn phí'], ['Nên dành', '30–45 phút'], ['Trang phục', 'Quần áo kín vai, quá gối']],
-  },
   nguxa: {
     sub: 'Quê hương của phở cuốn',
     p: ['Ngũ Xã là làng đúc đồng cổ bên hồ Trúc Bạch, nay là một khu phố nhỏ. Phở cuốn ra đời ở đây: bánh phở cán mỏng để nguyên tấm, cuốn thịt bò xào, rau thơm, chấm nước mắm chua ngọt.',
@@ -43,8 +36,8 @@ const ABOUT = {
   hoguom: {
     sub: 'Trái tim của Hà Nội',
     p: ['Hồ Hoàn Kiếm gắn với truyền thuyết vua Lê Lợi trả gươm thần cho Rùa Vàng sau khi đánh thắng quân Minh. Tháp Rùa giữa hồ xây cuối thế kỷ XIX, đã thành biểu tượng của Thủ đô.',
-        'Cầu Thê Húc sơn đỏ dẫn vào đền Ngọc Sơn trên đảo Ngọc, thờ Văn Xương Đế Quân và Đức Thánh Trần. Buổi tối cầu lên đèn rất đẹp. Phố Tạ Hiện cách hồ vài trăm mét là "phố Tây" với bia hơi, nem chua rán, đông nhất sau 20h.'],
-    hl: ['Cầu Thê Húc và đền Ngọc Sơn', 'Tháp Rùa lên đèn buổi tối', 'Nem chua rán, bia hơi Tạ Hiện'],
+        'Cầu Thê Húc sơn đỏ dẫn vào đền Ngọc Sơn trên đảo Ngọc, thờ Văn Xương Đế Quân và Đức Thánh Trần. Buổi tối cầu lên đèn rất đẹp. Đi một vòng hồ khoảng 1,7 km, mất chừng 40 phút; buổi tối mát và đông người tập thể dục, ngắm đèn.'],
+    hl: ['Cầu Thê Húc và đền Ngọc Sơn', 'Tháp Rùa lên đèn buổi tối', 'Dạo vòng hồ buổi tối'],
     info: [['Đền Ngọc Sơn', 'Vé ~30k, mở 8h–18h'], ['Phố đi bộ', 'Tối thứ Sáu đến Chủ nhật'], ['Nên dành', '1,5–2 giờ']],
   },
   lang: {
@@ -140,10 +133,10 @@ const ABOUT = {
   },
   caugiay: {
     sub: 'Ăn no trước khi vào triển lãm',
-    p: ['Khu Nguyễn Văn Huyên, Hoàng Quốc Việt gần nhiều trường đại học nên quán cơm, bún giá rẻ, phục vụ nhanh.',
+    p: ['Quanh Bảo tàng Lịch sử Quân sự, khu Mễ Trì – Đại lộ Thăng Long có nhiều quán cơm văn phòng, bún, phở phục vụ nhanh, giá mềm.',
         'Triển lãm không cho mang đồ ăn, nước uống vào và có thể phải đứng xếp hàng lâu, nên ăn no và đi vệ sinh trước khi đi.'],
-    hl: ['Cơm bình dân sinh viên', 'Bún, phở trộn', 'Gọi Grab ngay tại quán'],
-    info: [['Giá', '35–50k'], ['Mẹo', 'Rời quán trước 12h30']],
+    hl: ['Cơm văn phòng tự chọn', 'Bún, phở trộn', 'Gọi Grab ngay tại quán'],
+    info: [['Giá', '35–60k'], ['Mẹo', 'Rời quán trước 12h vì đường sang Gia Lâm dài']],
   },
   gialam: {
     sub: 'Triển lãm Quốc phòng quốc tế lần thứ ba',
@@ -177,15 +170,8 @@ const ABOUT = {
     sub: 'Hai món Hà Nội cầu kỳ',
     p: ['Bún thang là món tiêu biểu của ẩm thực Hà Nội: nước dùng gà trong, trên bát bún xếp trứng tráng thái sợi, giò lụa, gà xé, củ cải muối, thêm chút mắm tôm và tinh dầu cà cuống.',
         'Miến lươn Hà Nội dùng lươn chiên giòn, ăn khô hoặc nước, nổi tiếng ở phố Hàng Điếu.'],
-    hl: ['Bún thang nhiều màu', 'Miến lươn chiên giòn', 'Ăn chậm, đi bộ sang Hỏa Lò'],
+    hl: ['Bún thang nhiều màu', 'Miến lươn chiên giòn', 'Ăn xong dạo phố cổ'],
     info: [['Giá', '50–70k']],
-  },
-  hoalo: {
-    sub: 'Từ "Maison Centrale" tới "Hanoi Hilton"',
-    p: ['Nhà tù do Pháp xây năm 1896, tên chữ Pháp "Maison Centrale" còn trên cổng. Đây là nơi giam giữ nhiều chiến sĩ cách mạng; nhiều người đã vượt ngục qua đường cống ngầm.',
-        'Trong chiến tranh 1964–1973 nhà tù giam phi công Mỹ bị bắn rơi, họ đặt tên mỉa mai là "Hanoi Hilton". Phần lớn khu nhà tù bị phá năm 1993, phần còn lại thành di tích.'],
-    hl: ['Cổng Maison Centrale', 'Khu biệt giam và máy chém', 'Phòng trưng bày phi công Mỹ'],
-    info: [['Giờ mở cửa', '8h–17h'], ['Vé', '50k'], ['Nên dành', '1–1,5 giờ'], ['Thêm', 'Có tour đêm "Đêm thiêng liêng", đặt trước']],
   },
   pholo: {
     sub: '36 phố phường, mỗi phố một nghề',
@@ -194,18 +180,18 @@ const ABOUT = {
     hl: ['Ô mai Hàng Đường, bánh cốm Hàng Than', 'Ô Quan Chưởng', 'Nhà cổ 87 Mã Mây'],
     info: [['Nhà cổ Mã Mây', 'Vé ~10k, 8h–17h'], ['Mẹo', 'Mặc cả nhẹ nhàng; ô mai thử trước khi mua']],
   },
-  longbien: {
-    sub: 'Cây cầu thép hơn 120 tuổi trên sông Hồng',
-    p: ['Cầu được xây từ 1898 đến 1902, khi đó mang tên cầu Doumer theo tên Toàn quyền Đông Dương. Cầu dài hơn 1,6 km, là một trong những cây cầu lớn nhất châu Á thời ấy, do công ty Daydé & Pillé của Pháp thi công.',
-        'Trong chiến tranh cầu bị ném bom nhiều lần và được sửa lại; những nhịp chắp vá vẫn còn thấy rõ. Hiện cầu chỉ cho tàu hỏa, xe máy, xe đạp và người đi bộ. Đứng giữa cầu nhìn hoàng hôn trên sông Hồng, đoàn tàu chạy sát bên là trải nghiệm rất Hà Nội.'],
-    hl: ['Hoàng hôn trên sông Hồng', 'Tàu chạy trên cầu', 'Bãi giữa sông nhìn từ trên cao'],
-    info: [['Vé', 'Miễn phí'], ['Lối lên', 'Cầu thang đầu phố Phùng Hưng'], ['Lưu ý', 'Đi đúng làn bộ hành, giữ chặt điện thoại']],
-  },
   chaca: {
-    sub: 'Bữa tối cuối cùng ở Hà Nội',
+    sub: 'Bữa tối phố cổ trước giờ tàu chạy',
     p: ['Chả cá Lã Vọng nổi tiếng tới mức phố Hàng Sơn được đổi tên thành phố Chả Cá. Cá lăng ướp nghệ, riềng, mẻ, nướng rồi đảo với thì là, hành trên chảo nóng ngay tại bàn, ăn với bún, lạc rang, mắm tôm.',
         'Bún ốc Hà Nội có ốc nguội chấm nước dấm ớt, hoặc bún ốc nóng chua thanh vị cà chua, giấm bỗng; quán ngon nằm trong các ngõ phố cổ.'],
-    hl: ['Chả cá đảo thì là tại bàn', 'Bún ốc nguội', 'Mua bánh mì cho sáng mai'],
+    hl: ['Chả cá đảo thì là tại bàn', 'Bún ốc nguội', 'Đi bộ sang phố cà phê đường tàu'],
     info: [['Giá', 'Chả cá ~100–150k/người, bún ốc ~40k']],
+  },
+  duongtau: {
+    sub: 'Uống cà phê, tàu chạy qua sát chân bàn',
+    p: ['Tuyến đường sắt xuyên qua khu dân cư Hà Nội có từ đầu thế kỷ XX, thời Pháp. Đoạn Phùng Hưng – Trần Phú và ngõ 224 Lê Duẩn có nhà dân ở sát hai bên ray, chỉ cách đoàn tàu khoảng một mét.',
+        'Khoảng chục năm gần đây nhiều nhà mở quán cà phê ngay trên lối đi cạnh ray, thành điểm du khách rất thích. Vì lý do an toàn, chính quyền nhiều lần yêu cầu dừng đón khách, rồi các quán lại mở. Khi đi nên hỏi quán giờ tàu và làm đúng theo hướng dẫn.'],
+    hl: ['Khoảnh khắc tàu chạy qua', 'Cà phê trứng, cà phê muối bên ray', 'Phố đèn lồng buổi tối'],
+    info: [['Giá', 'Đồ uống ~40–60k'], ['Giờ tàu', 'Hỏi quán; buổi tối thường có chuyến 19h–20h30'], ['An toàn', 'Không đứng trên ray, lùi sát vào khi tàu tới'], ['Lưu ý', 'Có thể bị chặn; thay bằng ngõ 224 Lê Duẩn']],
   },
 };
